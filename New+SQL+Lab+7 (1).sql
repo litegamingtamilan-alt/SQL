@@ -565,4 +565,44 @@ ON a.AccountID = t.AccountID
 WHERE a.Balance > 30000
 ORDER BY a.Balance DESC;
 
+use hr;
+
+select *
+from employees
+where salary>
+(select avg(salary) from employees);
+
+SELECT *
+FROM employee
+WHERE works = 'Neena';
+
+SELECT *
+FROM employee
+WHERE company_name = 'Neena';
+
+
+DESC employees;
+select department_id
+from employees
+where first_name="neena"
+select *
+where department_id=
+(select department_id
+from employees
+where first_name="neena"
+)
+
+select which department
+from employees
+which first_name="neena";
+
+SELECT d.department_name
+FROM employees e
+JOIN departments d
+ON e.department_id = d.department_id
+WHERE e.first_name = 'Neena';
+
+s
+
+
 
